@@ -35,6 +35,7 @@ starting with free local models (Ollama) and moving to hosted providers one at a
 | 15 Bonus: Autonomous SWE Agent | [notes/15-autonomous-swe-agent.md](notes/15-autonomous-swe-agent.md) |
 | [v2] topics study guide (beginner explanations) | [notes/v2-topics-study-guide.md](notes/v2-topics-study-guide.md) |
 | Observability guide (Phoenix + Prometheus/Grafana) | [notes/observability-guide.md](notes/observability-guide.md) · demo: [projects/observability-demo](projects/observability-demo/) |
+| Reading recommendations (3 books + when to read them) | [notes/reading-recommendations.md](notes/reading-recommendations.md) |
 | Not covered + resources | [notes/99-gaps-and-further-resources.md](notes/99-gaps-and-further-resources.md) |
 
 Diagrams use Mermaid and render directly on GitHub. Code targets local Ollama models; blocks that need a model were not executed here, so expect small fixes as library APIs evolve.
