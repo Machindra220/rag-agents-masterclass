@@ -5,8 +5,18 @@ starting with free local models (Ollama) and moving to hosted providers one at a
 
 - **Syllabus:** [SYLLABUS.md](SYLLABUS.md): unified IIT Roorkee + Crio.Do path, 20 modules from basics to advanced (~33 weeks plus a setup week), plus an optional bonus capstone.
 - **Source syllabi:** IIT programme (base) · 12-month v2 syllabus ([v2] bricks) · Crio.Do: [CRIO_SYLLABUS.md](CRIO_SYLLABUS.md) · **comparison:** [COMPARISON.md](COMPARISON.md)
+- **Quick-start lessons:** [`lessons/`](lessons/): Ask My Notes (RAG) and My First Agent, runnable in minutes.
 - **Notes:** one file per module in [`notes/`](notes/).
 - **Projects** will live in [`projects/`](projects/) (`00-hello-local-llm/`, `01-llm-api-service/`, …) as we build them.
+
+## Get started
+
+```bash
+git clone https://github.com/Machindra220/rag-agents-masterclass.git
+cd rag-agents-masterclass
+```
+
+Everything lives on the `main` branch. Start with [`lessons/`](lessons/), then `notes/00-setup-and-local-llms.md`.
 
 ## Notes
 
