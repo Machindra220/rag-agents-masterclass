@@ -1,6 +1,6 @@
 # Module 8 — Agent Architecture, Tooling and Memory Systems
 
-> Phase 5 · Weeks 16–17 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-8-agent-architecture-tooling-and-memory-systems)
+> Phase 5 · Weeks 16–17 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-8--agent-architecture-tooling-and-memory-weeks-1819)
 
 **Goal:** build an agent that uses real tools, handles failures gracefully and doesn't go rogue.
 

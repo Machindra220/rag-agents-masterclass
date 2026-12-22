@@ -1,6 +1,6 @@
 # Module 10 — Multi-Agent Coordination Systems
 
-> Phase 5 · Week 20 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-10-multi-agent-coordination-systems)
+> Phase 5 · Week 20 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-10--multi-agent-coordination-week-21)
 
 **Goal:** coordinate several agents on one task — and know when one agent is the smarter call.
 

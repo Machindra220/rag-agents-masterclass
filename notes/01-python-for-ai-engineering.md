@@ -1,6 +1,6 @@
 # Module 1 — Python for AI Engineering
 
-> Phase 1 · Weeks 1–3 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-1-python-for-ai-engineering)
+> Phase 1 · Weeks 1–3 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-1--python-for-ai-engineering-weeks-13)
 
 **Goal:** write Python that belongs in a production codebase, not just scripts that work on your laptop.
 

@@ -1,6 +1,6 @@
 # Module 9 — Agent Orchestration and Human Oversight (LangGraph)
 
-> Phase 5 · Weeks 18–19 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-9-agent-orchestration-and-human-oversight)
+> Phase 5 · Weeks 18–19 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-9--agent-orchestration-and-human-oversight-week-20)
 
 **Goal:** design agent workflows where a human stays in the loop at the right moments, state survives restarts,
 and every decision is auditable.

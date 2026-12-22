@@ -1,6 +1,6 @@
 # Module 3 — Prompt Engineering, Evaluation and Reliability
 
-> Phase 2 · Weeks 5–6 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-3-prompt-engineering-evaluation-and-reliability)
+> Phase 2 · Weeks 5–6 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-3--prompt-engineering-context-engineering-evaluation-and-reliability-weeks-78)
 
 **Goal:** stop guessing whether prompts work — measure them, then improve what you measure.
 

@@ -1,6 +1,6 @@
 # Module 2 — LLM Architecture and Model Ecosystem
 
-> Phase 2 · Weeks 4–5 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-2-llm-architecture-and-model-ecosystem)
+> Phase 2 · Weeks 4–5 · Level 1 Understand · [Syllabus](../SYLLABUS.md#module-2--llm-architecture-and-model-ecosystem-weeks-56)
 
 **Goal:** understand what happens inside an LLM well enough to choose a model with numbers, not hype.
 

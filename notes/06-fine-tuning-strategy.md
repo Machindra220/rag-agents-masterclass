@@ -1,6 +1,6 @@
 # Module 6 — Fine-Tuning Strategy and Adaptation Frameworks
 
-> Phase 4 · Week 13 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-6-fine-tuning-strategy-and-adaptation-frameworks)
+> Phase 4 · Week 13 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-6--fine-tuning-strategy-week-15)
 
 **Goal:** answer "should we fine-tune this?" with a framework and a baseline, not a gut feeling.
 
@@ -8,9 +8,9 @@
 
 ```mermaid
 flowchart TD
-    S[Problem] --> K{Does the model lack<br/>KNOWLEDGE (facts, docs)?}
+    S[Problem] --> K{"Does the model lack<br/>KNOWLEDGE (facts, docs)?"}
     K -- yes --> R[RAG<br/>facts change, need citations]
-    K -- no --> B{Does it lack a BEHAVIOUR<br/>(format, style, narrow skill)?}
+    K -- no --> B{"Does it lack a BEHAVIOUR<br/>(format, style, narrow skill)?"}
     B -- no --> P[Better prompting + evals]
     B -- yes --> T{Fixed by few-shot prompting<br/>at acceptable cost/latency?}
     T -- yes --> P

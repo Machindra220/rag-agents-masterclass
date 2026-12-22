@@ -1,6 +1,6 @@
 # Module 5 — Production RAG and Retrieval Optimisation
 
-> Phase 3 · Weeks 10–12 · Level 2 Build · [Syllabus](../SYLLABUS.md#module-5-production-rag-and-retrieval-optimisation)
+> Phase 3 · Weeks 10–12 · Level 2 Build · [Syllabus](../SYLLABUS.md#module-5--production-rag-and-retrieval-optimisation-weeks-1214)
 
 **Goal:** when your RAG gives a wrong answer, know exactly why — and fix it with measured improvements.
 

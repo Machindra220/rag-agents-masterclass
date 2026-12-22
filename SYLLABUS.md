@@ -1,5 +1,7 @@
 # AI Agents & RAG — Unified Brick-by-Brick Syllabus (Basics → Advanced)
 
+> **V2 syllabus.** The current course is [SYLLABUS_V3.md](SYLLABUS_V3.md); progress is tracked in [PROGRESS.md](PROGRESS.md).
+
 One self-study path that combines two programmes:
 
 - [IIT Roorkee PG Certificate in Agentic and RAG Systems for AI Engineering](https://ihub-iitroorkee.emeritus.org/iitr-post-graduate-certificate-in-agentic-and-rag-systems-for-ai-engineering) (iHUB DivyaSampark with Emeritus, Batch 2): the base structure

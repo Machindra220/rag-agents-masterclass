@@ -1,6 +1,6 @@
 # Module 0 — Environment and Local Models
 
-> Phase 0 · Week 0 · [Syllabus](../SYLLABUS.md#module-0-environment-and-local-models)
+> Phase 0 · Week 0 · [Syllabus](../SYLLABUS.md#module-0--setup-and-local-llms-week-0-added)
 
 **Goal:** by the end of this module you can run an open-source LLM on your own laptop, call it from Python,
 stream its answer, and measure how fast it is — with no API key and no cost.

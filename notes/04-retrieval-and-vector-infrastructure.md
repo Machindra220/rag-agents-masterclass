@@ -1,6 +1,6 @@
 # Module 4 — Retrieval Architecture and Vector Infrastructure
 
-> Phase 3 · Weeks 7–9 · Level 2 Build · [Syllabus](../SYLLABUS.md#module-4-retrieval-architecture-and-vector-infrastructure)
+> Phase 3 · Weeks 7–9 · Level 2 Build · [Syllabus](../SYLLABUS.md#module-4--retrieval-architecture-and-vector-infrastructure-weeks-911)
 
 **Goal:** turn a folder of documents into a system that finds the right passage and answers from it.
 

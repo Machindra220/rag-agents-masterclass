@@ -1,6 +1,6 @@
 # Module 7 — Parameter-Efficient Model Adaptation (LoRA / QLoRA)
 
-> Phase 4 · Weeks 14–15 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-7-parameter-efficient-model-adaptation)
+> Phase 4 · Weeks 14–15 · Level 3 Adapt and Act · [Syllabus](../SYLLABUS.md#module-7--parameter-efficient-adaptation-post-training-and-distillation-weeks-1617)
 
 **Goal:** fine-tune an open-source model on your data on a single free GPU, evaluate it against the base model,
 and run it locally in Ollama.

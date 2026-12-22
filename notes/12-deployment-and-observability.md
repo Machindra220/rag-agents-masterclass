@@ -1,6 +1,6 @@
 # Module 12 — AI Deployment, Observability and Runtime Operations
 
-> Phase 6 · Weeks 22–23 · Level 4 Ship · [Syllabus](../SYLLABUS.md#module-12-ai-deployment-observability-and-runtime-operations)
+> Phase 6 · Weeks 22–23 · Level 4 Ship · [Syllabus](../SYLLABUS.md#module-12--deployment-observability-and-runtime-operations-weeks-2425)
 
 **Goal:** your AI system is live, monitored, and you get alerted before the user does when something goes wrong.
 

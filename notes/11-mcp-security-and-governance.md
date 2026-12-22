@@ -1,6 +1,6 @@
 # Module 11 — MCP Protocols, AI Security and Governance
 
-> Phase 6 · Weeks 21–22 · Level 4 Ship · [Syllabus](../SYLLABUS.md#module-11-mcp-protocols-ai-security-and-governance)
+> Phase 6 · Weeks 21–22 · Level 4 Ship · [Syllabus](../SYLLABUS.md#module-11--mcp-ai-security-and-governance-weeks-2223)
 
 **Goal:** connect assistants to tools and data through MCP, and be able to tell your CTO: this AI system is secure,
 auditable and compliant with India's DPDP rules.

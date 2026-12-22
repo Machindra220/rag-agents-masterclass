@@ -1,5 +1,19 @@
 # RAG & AI Agents Masterclass
 
+## V3: AI, Generative AI, RAG and Agentic AI
+
+Beginner to production in modules `00`–`20`.
+
+1. Read the [syllabus](SYLLABUS_V3.md) and [roadmap](LEARNING_ROADMAP.md).
+2. Open the folder for your module, for example [`00-prerequisites/`](00-prerequisites/README.md).
+3. Do the labs, record them in the [implementation log](IMPLEMENTATION_LOG.md), then update [progress](PROGRESS.md).
+
+Also: [coverage matrix](TOPIC_COVERAGE_MATRIX.md) · [deployment](DEPLOYMENT_STRATEGIES.md) · [optimization](AI_OPTIMIZATION_GUIDE.md) · [resources](RESOURCES.md) · [changelog](V3_CHANGELOG.md)
+
+---
+
+## V2 material (still valid, reused by V3)
+
 Hands-on, brick-by-brick learning path for building production-grade RAG pipelines and Agentic AI systems,
 starting with free local models (Ollama) and moving to hosted providers one at a time.
 
@@ -16,7 +30,7 @@ git clone https://github.com/Machindra220/rag-agents-masterclass.git
 cd rag-agents-masterclass
 ```
 
-Everything lives on the `main` branch. Start with [`lessons/`](lessons/), then `notes/00-setup-and-local-llms.md`.
+V3 is developed on the `V3` branch until it is merged into `main`. Start with [`lessons/`](lessons/), then `notes/00-setup-and-local-llms.md`.
 
 ## Notes
 
