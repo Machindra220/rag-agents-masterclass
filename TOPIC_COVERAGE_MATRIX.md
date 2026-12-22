@@ -10,7 +10,7 @@ line-by-line review, so confirm a module's row when you write its lessons.
 | V3 module | Status | Covered | Partial or needs more depth | Missing | Needs update | Needs hands-on | V2 source |
 |---|---|---|---|---|---|---|---|
 | 00 Prerequisites | Partially Covered | Python, async, Git, FastAPI | SQL, virtual environments | HTTP status codes, Linux basics | — | SQL | notes 00, 01 |
-| 01 AI fundamentals | Missing | — | Agentic AI | AI history, narrow vs general, rule-based, hierarchy | — | All | — |
+| 01 AI fundamentals | Already Covered | History, narrow vs general, rules vs learning, hierarchy, terminology | Industry applications (brief) | — | — | — | 01-ai-fundamentals lessons |
 | 02 ML and DL | Partially Covered | Metrics, overfitting, PyTorch, transfer learning | Supervised learning | Unsupervised, semi-supervised, reinforcement, clustering, activations, gradient descent explanation | — | Clustering | notes 01a |
 | 03 NLP | Missing | — | Tokenization, semantic similarity | Preprocessing, stemming, BoW, TF-IDF, Word2Vec, GloVe, NER | — | All | v2 guide |
 | 04 Generative AI | Partially Covered | Tokens, sampling, hallucination, model families | RLHF | Image, audio, video, diffusion | — | Multimodal | notes 02 |

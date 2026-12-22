@@ -99,7 +99,7 @@ Beginner to production. Module numbers are the learning order.
 
 **Completion criteria:** You can explain each term to a non-technical person
 
-**Existing material:** none yet (new lessons needed)
+**Existing material:** [lessons](01-ai-fundamentals/README.md)
 
 **Next:** Module 02 — Machine Learning and Deep Learning Basics
 

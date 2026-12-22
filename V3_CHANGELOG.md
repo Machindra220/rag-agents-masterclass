@@ -34,5 +34,8 @@ All of `notes/`, `lessons/`, `projects/`, `SYLLABUS.md`, `CRIO_SYLLABUS.md` and 
 - 13 broken links from `notes/` to syllabus headings.
 - One Mermaid diagram in `notes/06-fine-tuning-strategy.md` that did not render.
 
+## Lessons written
+- Module 01: three lessons and a spam-filter lab (the lab was run with Python 3.13).
+
 ## Not included
-No new lessons, labs or projects; those are written module by module.
+Lessons for the other modules and new projects; those are written module by module.
