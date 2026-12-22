@@ -4,6 +4,8 @@
 
 Beginner to production in modules `00`–`20`.
 
+**New here? Follow [START_HERE.md](START_HERE.md) step by step.**
+
 1. Read the [syllabus](SYLLABUS_V3.md) and [roadmap](LEARNING_ROADMAP.md).
 2. Open the folder for your module, for example [`00-prerequisites/`](00-prerequisites/README.md).
 3. Do the labs, record them in the [implementation log](IMPLEMENTATION_LOG.md), then update [progress](PROGRESS.md).
